@@ -1,0 +1,242 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1a1a2e;
+  color: #fff;
+}
+
+/* conteiner principal */
+.container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 40px;
+  gap: 40px;
+  align-items: stretch;
+}
+
+/* Perfil */
+.perfil-box {
+  text-align: center;
+  max-width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-right: 50px;
+  border-right: 2px solid #af01ff;
+  height: auto;
+}
+
+/* Avatar */
+.perfil {
+  width: 220px;
+  border-radius: 10%;
+  filter: drop-shadow(1px 1px 20px #af01ff);
+  margin-bottom: 15px;
+}
+
+/* Nome */
+.nome {
+  font-size: 2.2em;
+  font-weight: bold;
+  color: #af01ff;
+  margin: 10px 0 5px 0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Cargo */
+.cargo {
+  font-size: 1.1em;
+  color: #cccccc;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* Hobbie */
+.hobbies h2 {
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #af01ff;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.hobbies img, .contato img {
+  width: 60px;
+  height: 60px;
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+.hobbies img:hover {
+  transform: scale(1.12);
+}
+
+
+/* Conteudo */
+.conteudo {
+  display: flex;
+  flex-direction: column;
+  max-width: 800px;
+}
+
+/* Sobre mim */
+.sobre-mim,
+.ferramentas,
+.informações-adicionais,
+.projetos {
+  max-width: 800px;
+  margin-left: 20px;
+}
+
+.sobre-mim h2 {
+  color: #af01ff;
+  font-size: 1.6em;
+  margin-bottom: 15px;
+}
+
+.sobre-mim p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.informações-adicionais h2 {
+  color: #af01ff;
+  font-size: 1.6em;
+  margin-bottom: 15px;
+}
+
+.informações-adicionais p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.projetos h2 {
+  color: #af01ff;
+  font-size: 1.6em;
+  margin-bottom: 15px;
+}
+
+.link1 {
+  display: inline-block;
+  padding: 12px 25px;
+  margin: 10px 10px 0 0;
+  background-color: #af01ff;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.link1:hover {
+  background-color: #d41cff;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(175, 1, 255, 0.5);
+}
+
+.link2 {
+  display: inline-block;
+  padding: 12px 25px;
+  margin: 10px 10px 0 0;
+  background-color: #af01ff;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.link2:hover {
+  background-color: #d41cff;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(175, 1, 255, 0.5);
+}
+
+/* ferramentas */
+.ferramentas h2 {
+  color: #af01ff;
+  margin-bottom: 15px;
+}
+
+/* Container dos ícones */
+.ferramentas-icones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+/* cards ferramentas */
+.card-ferramenta {
+  background-color: #232347;
+  border: 1px solid #3a3a6a;
+  border-radius: 8px; /* bordas levemente arredondadas */
+  padding: 10px;
+  width: 80px; /* formato retangular */
+  height: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 10px rgba(175, 1, 255, 0.15);
+  transition: all 0.25s ease-in-out;
+}
+
+.card-ferramenta:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 0 20px rgba(175, 1, 255, 0.4);
+}
+
+/* Ícones dentro dos cards */
+.card-ferramenta img {
+  max-width: 90px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* tamanhos individuais */
+.teamviewer {
+  width: 150px;
+  height: 50px;
+}
+
+.outlook {
+  width: 120px;
+  height: 60px;
+}
+
+.teams {
+  width: 140px;
+  height: 80px;
+}
+
+.whatsapp {
+  width: 130px;
+  height: 30px;
+}
+
+.access {
+  width: 120px;
+  height: 40px;
+}
+
+.sql {
+  width: 180px;
+  height: 90px;
+}
+
+/* Efeitos gerais */
+.ferramentas-icones img:hover,
+.ferramentas img:hover {
+  transform: scale(1.08);
+  filter: drop-shadow(0 0 8px #af01ff);
+}
+
+html, body {
+  height: 100%;
+}
